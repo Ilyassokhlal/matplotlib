@@ -60,7 +60,7 @@ axes[0].tick_params(axis="x", rotation = 45)
 daily_sales = df.groupby("date")["sales"].sum()
 axes[1].plot(daily_sales.index, daily_sales.values, color="seagreen")
 axes[1].set_title("Daily Sales")
-axes[1].set_xlabel("Sales")
+axes[1].set_xlabel("Days")
 
 # Histogram: Distribution
 df["sales"].dropna().hist(ax=axes[2], bins=6, color="coral", edgecolor="black")
